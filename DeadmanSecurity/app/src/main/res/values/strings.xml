@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DeadmanSecurity</string>
+    <string name="device_admin_description">Needed to wipe data if deadman timer expires or intrusion is detected.</string>
+</resources>
